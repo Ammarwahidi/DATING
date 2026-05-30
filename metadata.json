@@ -1,0 +1,6 @@
+{
+  "name": "Will You Go Out With Me?",
+  "description": "An interactive, humorous date proposal web app built exclusively for asking your girlfriend on a date. Includes playful games, dynamic 'No' button evasion, a hilarious custom-built guilt-trip engine, and a romantic schedule planner.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
